@@ -28,3 +28,7 @@ O projeto TrenaDigital utiliza um microcontrolador Arduino MEGA e um sensor ultr
 10. A medida realizada, em centímetros, será exibida no aplicativo "Serial Bluetooth Terminal".
 
 ![Visualição das medida em cm](https://github.com/vitorsbarboza/TrenaDigital/blob/main/Imagens/Medida.jpeg)
+
+### Conclusão
+
+O projeto TrenaDigital é uma iniciativa de quatro integrantes de um grupo de estudos, que visa utilizar um microcontrolador Arduino e um sensor ultrassônico HC-SR04 para medir a distância de um objeto e enviar essa informação para um smartphone. A placa escolhida para a realização do projeto foi a ESP32, e a plataforma de desenvolvimento utilizada foi o VS Code com a extensão PlataformIO. O objetivo do projeto foi alcançado com sucesso, e foi comprovado por meio de testes que a trena desenvolvida é funcional e possui boa precisão nas medições.
