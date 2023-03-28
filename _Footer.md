@@ -1,3 +1,6 @@
+# O projeto TrenaDigital utiliza um microcontrolador Arduino MEGA e um sensor ultrassônico HC-SR04 para medir a distância de um objeto e enviar essa informação para um smartphone via Bluetooth. É necessário conectar o sensor ultrassônico ao Arduino MEGA por meio de um circuito simples e o módulo Bluetooth por meio de um circuito de comunicação serial. Após desenvolver o código, é possível testar o projeto conectando o smartphone ao módulo Bluetooth para verificar a leitura da distância na tela. O projeto pode ser ajustado para incluir recursos adicionais, como exibição gráfica da distância e alertas sonoros quando a distância se aproxima de um limite definido.
+
+
 1. Faça o download do repositório do projeto.
 2. Deve ser montado o circuito contendo o botão, o sensor, a placa ESP32 e os demais elementos necessários. Isso inclui um resistor de 1 kohm e um capacitor de 10uF para o circuito de conexão do sensor ultrassônico ao microcontrolador. Você pode encontrar a placa ESP32 em sites como [Google Shopping](https://www.google.com/search?q=ESP32+(board)) ou [Amazon](https://www.amazon.com/esp32-board/s?k=esp32+board).
 3. Conecte a placa ESP32 ao computador via USB.
