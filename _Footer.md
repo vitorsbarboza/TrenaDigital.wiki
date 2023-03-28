@@ -4,7 +4,6 @@ O projeto TrenaDigital utiliza um microcontrolador Arduino MEGA e um sensor ultr
 
 #### Materiais Utilizados
 
-- Arduino MEGA
 - Sensor ultrassônico HC-SR04
 - Módulo Bluetooth HC-05
 - Placa ESP32
