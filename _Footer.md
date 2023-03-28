@@ -2,7 +2,11 @@
 
 
 1. Faça o download do repositório do projeto.
-2. Deve ser montado o circuito contendo o botão, o sensor, a placa ESP32 e os demais elementos necessários. Isso inclui um resistor de 1 kohm e um capacitor de 10uF para o circuito de conexão do sensor ultrassônico ao microcontrolador. Você pode encontrar a placa ESP32 em sites como [Google Shopping](https://www.google.com/search?q=ESP32+(board)) ou [Amazon](https://www.amazon.com/esp32-board/s?k=esp32+board).
+
+2. Monte o circuito contendo o botão, o sensor, a placa ESP32 e os demais elementos necessários. Isso inclui um resistor de 1 kohm e um capacitor de 10uF para o circuito de conexão do sensor ultrassônico ao microcontrolador. Você pode encontrar a placa ESP32 em sites como [Google Shopping](https://www.google.com/search?q=ESP32+(board)) ou [Amazon](https://www.amazon.com/esp32-board/s?k=esp32+board).
+![Montagem do cirrcuito na ProtoBoard](https://github.com/vitorsbarboza/TrenaDigital/blob/main/Imagens/Circuito.jpeg)
+
+
 
 3. Conecte a placa ESP32 ao computador via USB.
 4. Após baixar e instalar o editor de código VSCode, adicione a extensão PlataformIO. Você pode encontrar o VSCode em [Visual Studio Code](https://code.visualstudio.com/), e a extensão PlataformIO em [PlataformIO IDE for VSCode](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide).
