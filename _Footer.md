@@ -8,9 +8,7 @@ O projeto TrenaDigital utiliza um microcontrolador Arduino MEGA e um sensor ultr
 - Sensor ultrassônico HC-SR04
 - Módulo Bluetooth HC-05
 - Placa ESP32
-- Resistor de 1 kohm
-- Capacitor de 10uF
-- Editor de código VSCode
+- Editor de texto VSCode
 - Extensão PlataformIO para VSCode
 - Aplicativo "Serial Bluetooth Terminal" para smartphone
 
