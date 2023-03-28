@@ -19,9 +19,12 @@
 6. Conecte o aplicativo ao microcontrolador via Bluetooth, para receber os dados de distância medidos pelo sensor ultrassônico.
 
 7. Segure o botão de boot da placa e na sequência execute o arquivo main.cpp.
+
 8. Aguarde a compilação do código.
 
 9. Posicione algum objeto à frente do sensor e pressione o botão.
 
 10. A medida realizada, em centímetros, será exibida no aplicativo "Serial Bluetooth Terminal".
+
+![Visualição das medida em cm](https://github.com/vitorsbarboza/TrenaDigital/blob/main/Imagens/Medida.jpeg)
 
